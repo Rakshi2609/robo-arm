@@ -15,4 +15,7 @@ venv/
 .DS_Store
 .idea/
 Thumbs.db
-config.bat
+
+# env files
+.env*
+!.env.example
